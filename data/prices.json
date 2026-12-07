@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:55:06.413Z",
+  "generatedAt": "2026-12-07T11:42:10.575Z",
   "providers": [
     "champions",
     "p1"
@@ -14,7 +14,7 @@
       "home": "Leeds United",
       "away": "Newcastle United",
       "date": "2026-09-14",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": "https://champions-travel.com/football/leeds-united",
@@ -32,7 +32,7 @@
       "home": "Leeds United",
       "away": "Crystal Palace",
       "date": "2026-09-20",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": "https://champions-travel.com/football/leeds-united",
@@ -50,7 +50,7 @@
       "home": "Arsenal",
       "away": "Leeds United",
       "date": "2026-10-10",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 885,
         "sourcePrice": 991,
@@ -72,7 +72,7 @@
       "home": "Leeds United",
       "away": "Manchester United",
       "date": "2026-10-18",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 562,
         "sourcePrice": 628,
@@ -92,7 +92,7 @@
       "home": "Sunderland",
       "away": "Leeds United",
       "date": "2026-10-25",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -108,7 +108,7 @@
       "home": "Bournemouth",
       "away": "Leeds United",
       "date": "2026-10-31",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -124,7 +124,7 @@
       "home": "Leeds United",
       "away": "Tottenham Hotspur",
       "date": "2026-11-07",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 329,
         "sourcePrice": 366,
@@ -144,7 +144,7 @@
       "home": "Chelsea",
       "away": "Leeds United",
       "date": "2026-11-21",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 474,
         "sourcePrice": 521,
@@ -164,7 +164,7 @@
       "home": "Leeds United",
       "away": "Coventry City",
       "date": "2026-11-28",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 448,
         "sourcePrice": 491,
@@ -184,7 +184,7 @@
       "home": "Manchester City",
       "away": "Leeds United",
       "date": "2026-12-02",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 90,
         "sourcePrice": 98,
@@ -206,7 +206,7 @@
       "home": "Leeds United",
       "away": "Ipswich Town",
       "date": "2026-12-05",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 180,
         "sourcePrice": 195,
@@ -226,7 +226,7 @@
       "home": "Liverpool FC",
       "away": "Leeds United",
       "date": "2026-12-12",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": "https://champions-travel.com/football/liverpool-fc",
@@ -243,7 +243,7 @@
       "home": "Leeds United",
       "away": "Fulham",
       "date": "2026-12-19",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 420,
         "sourcePrice": 454,
@@ -261,7 +261,7 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "date": "2026-12-26",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 115,
         "sourcePrice": 124,
@@ -279,7 +279,7 @@
       "home": "Hull City",
       "away": "Leeds United",
       "date": "2026-12-29",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -295,7 +295,7 @@
       "home": "Leeds United",
       "away": "Everton",
       "date": "2027-01-01",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 450,
         "sourcePrice": 486,
@@ -313,7 +313,7 @@
       "home": "Leeds United",
       "away": "Manchester City",
       "date": "2027-01-06",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 331,
         "sourcePrice": 357,
@@ -331,7 +331,7 @@
       "home": "Tottenham Hotspur",
       "away": "Leeds United",
       "date": "2027-01-16",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 150,
         "sourcePrice": 162,
@@ -349,7 +349,7 @@
       "home": "Leeds United",
       "away": "Chelsea",
       "date": "2027-01-23",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 360,
         "sourcePrice": 389,
@@ -367,7 +367,7 @@
       "home": "Coventry City",
       "away": "Leeds United",
       "date": "2027-01-30",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -383,7 +383,7 @@
       "home": "Leeds United",
       "away": "Bournemouth",
       "date": "2027-02-06",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 360,
         "sourcePrice": 389,
@@ -401,7 +401,7 @@
       "home": "Everton",
       "away": "Leeds United",
       "date": "2027-02-10",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -417,7 +417,7 @@
       "home": "Leeds United",
       "away": "Aston Villa",
       "date": "2027-02-20",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 390,
         "sourcePrice": 421,
@@ -435,7 +435,7 @@
       "home": "Fulham",
       "away": "Leeds United",
       "date": "2027-02-27",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 91,
         "sourcePrice": 98,
@@ -455,7 +455,7 @@
       "home": "Leeds United",
       "away": "Hull City",
       "date": "2027-03-03",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 331,
         "sourcePrice": 357,
@@ -473,7 +473,7 @@
       "home": "Leeds United",
       "away": "Brighton & Hove Albion",
       "date": "2027-03-13",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 390,
         "sourcePrice": 421,
@@ -491,7 +491,7 @@
       "home": "Newcastle United",
       "away": "Leeds United",
       "date": "2027-03-20",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -507,7 +507,7 @@
       "home": "Leeds United",
       "away": "Nottingham Forest",
       "date": "2027-04-10",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 450,
         "sourcePrice": 486,
@@ -525,7 +525,7 @@
       "home": "Brentford",
       "away": "Leeds United",
       "date": "2027-04-17",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 390,
         "sourcePrice": 421,
@@ -543,7 +543,7 @@
       "home": "Leeds United",
       "away": "Liverpool FC",
       "date": "2027-04-24",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 440,
         "sourcePrice": 505,
@@ -563,7 +563,7 @@
       "home": "Ipswich Town",
       "away": "Leeds United",
       "date": "2027-05-01",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": null,
         "url": null,
@@ -579,7 +579,7 @@
       "home": "Leeds United",
       "away": "Arsenal",
       "date": "2027-05-08",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 450,
         "sourcePrice": 486,
@@ -597,7 +597,7 @@
       "home": "Manchester United",
       "away": "Leeds United",
       "date": "2027-05-15",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 174,
         "sourcePrice": 188,
@@ -615,7 +615,7 @@
       "home": "Leeds United",
       "away": "Sunderland",
       "date": "2027-05-23",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 390,
         "sourcePrice": 421,
@@ -633,7 +633,7 @@
       "home": "Crystal Palace",
       "away": "Leeds United",
       "date": "2027-05-30",
-      "checkedAt": "2026-12-07T01:55:06.413Z",
+      "checkedAt": "2026-12-07T11:42:10.575Z",
       "champions": {
         "price": 162,
         "sourcePrice": 175,
