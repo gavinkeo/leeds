@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-12T04:17:51.181Z",
+  "generatedAt": "2026-12-12T20:49:59.348Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
       "2026-12-12": [
-        {
-          "departureTime": "12:15",
-          "arrivalTime": "13:30",
-          "flightNumber": null
-        },
         {
           "departureTime": "22:40",
           "arrivalTime": "23:55",
@@ -2073,11 +2068,6 @@
     },
     "MAN-ORK": {
       "2026-12-12": [
-        {
-          "departureTime": "13:55",
-          "arrivalTime": "15:10",
-          "flightNumber": null
-        },
         {
           "departureTime": "21:00",
           "arrivalTime": "22:15",
@@ -5641,13 +5631,6 @@
       ]
     },
     "ORK-BHX": {
-      "2026-12-12": [
-        {
-          "departureTime": "19:50",
-          "arrivalTime": "21:05",
-          "flightNumber": null
-        }
-      ],
       "2026-12-13": [
         {
           "departureTime": "12:55",
@@ -7442,16 +7425,6 @@
     },
     "ORK-STN": {
       "2026-12-12": [
-        {
-          "departureTime": "06:40",
-          "arrivalTime": "08:05",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "10:20",
-          "arrivalTime": "11:45",
-          "flightNumber": null
-        },
         {
           "departureTime": "21:45",
           "arrivalTime": "23:10",
@@ -10108,23 +10081,6 @@
       ]
     },
     "STN-ORK": {
-      "2026-12-12": [
-        {
-          "departureTime": "08:30",
-          "arrivalTime": "09:55",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "12:15",
-          "arrivalTime": "13:40",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "19:55",
-          "arrivalTime": "21:20",
-          "flightNumber": null
-        }
-      ],
       "2026-12-13": [
         {
           "departureTime": "06:00",
@@ -12870,7 +12826,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 2094,
+    "flightsLoaded": 2086,
     "failures": []
   }
 }
