@@ -1,23 +1,11 @@
 {
-  "generatedAt": "2026-12-15T12:46:17.407Z",
+  "generatedAt": "2026-12-16T06:37:40.418Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
-      "2026-12-15": [
-        {
-          "departureTime": "20:00",
-          "arrivalTime": "21:15",
-          "flightNumber": null
-        }
-      ],
       "2026-12-16": [
-        {
-          "departureTime": "06:10",
-          "arrivalTime": "07:25",
-          "flightNumber": null
-        },
         {
           "departureTime": "20:45",
           "arrivalTime": "22:00",
@@ -2031,13 +2019,6 @@
       ]
     },
     "MAN-ORK": {
-      "2026-12-15": [
-        {
-          "departureTime": "18:20",
-          "arrivalTime": "19:35",
-          "flightNumber": null
-        }
-      ],
       "2026-12-16": [
         {
           "departureTime": "07:50",
@@ -12622,7 +12603,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 2054,
+    "flightsLoaded": 2051,
     "failures": []
   }
 }
