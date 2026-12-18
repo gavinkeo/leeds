@@ -1,17 +1,10 @@
 {
-  "generatedAt": "2026-12-17T13:19:17.445Z",
+  "generatedAt": "2026-12-18T02:26:43.008Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
-      "2026-12-17": [
-        {
-          "departureTime": "20:40",
-          "arrivalTime": "21:55",
-          "flightNumber": null
-        }
-      ],
       "2026-12-18": [
         {
           "departureTime": "06:15",
@@ -2007,13 +2000,6 @@
       ]
     },
     "MAN-ORK": {
-      "2026-12-17": [
-        {
-          "departureTime": "19:00",
-          "arrivalTime": "20:15",
-          "flightNumber": null
-        }
-      ],
       "2026-12-18": [
         {
           "departureTime": "07:55",
@@ -4361,8 +4347,8 @@
       ],
       "2027-03-29": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4403,8 +4389,8 @@
       ],
       "2027-04-05": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4445,8 +4431,8 @@
       ],
       "2027-04-12": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4487,8 +4473,8 @@
       ],
       "2027-04-19": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4529,8 +4515,8 @@
       ],
       "2027-04-26": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4571,8 +4557,8 @@
       ],
       "2027-05-03": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4613,8 +4599,8 @@
       ],
       "2027-05-10": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4655,8 +4641,8 @@
       ],
       "2027-05-17": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4697,8 +4683,8 @@
       ],
       "2027-05-24": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ],
@@ -4739,8 +4725,8 @@
       ],
       "2027-05-31": [
         {
-          "departureTime": "14:45",
-          "arrivalTime": "15:50",
+          "departureTime": "14:25",
+          "arrivalTime": "15:30",
           "flightNumber": null
         }
       ]
@@ -5098,8 +5084,8 @@
       ],
       "2027-03-29": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5140,8 +5126,8 @@
       ],
       "2027-04-05": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5182,8 +5168,8 @@
       ],
       "2027-04-12": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5224,8 +5210,8 @@
       ],
       "2027-04-19": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5266,8 +5252,8 @@
       ],
       "2027-04-26": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5308,8 +5294,8 @@
       ],
       "2027-05-03": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5350,8 +5336,8 @@
       ],
       "2027-05-10": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5392,8 +5378,8 @@
       ],
       "2027-05-17": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5434,8 +5420,8 @@
       ],
       "2027-05-24": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ],
@@ -5476,8 +5462,8 @@
       ],
       "2027-05-31": [
         {
-          "departureTime": "13:10",
-          "arrivalTime": "14:20",
+          "departureTime": "12:50",
+          "arrivalTime": "14:00",
           "flightNumber": null
         }
       ]
@@ -6355,13 +6341,6 @@
       ]
     },
     "BHX-ORK": {
-      "2026-12-17": [
-        {
-          "departureTime": "13:10",
-          "arrivalTime": "14:25",
-          "flightNumber": null
-        }
-      ],
       "2026-12-18": [
         {
           "departureTime": "07:45",
@@ -7234,18 +7213,6 @@
       ]
     },
     "ORK-STN": {
-      "2026-12-17": [
-        {
-          "departureTime": "13:05",
-          "arrivalTime": "14:30",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "18:45",
-          "arrivalTime": "20:10",
-          "flightNumber": null
-        }
-      ],
       "2026-12-18": [
         {
           "departureTime": "07:50",
@@ -8719,8 +8686,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -8753,8 +8720,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
@@ -8848,8 +8815,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -8882,8 +8849,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
@@ -8977,8 +8944,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9011,8 +8978,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
@@ -9106,8 +9073,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9140,8 +9107,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
@@ -9235,8 +9202,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9269,13 +9236,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
-          "departureTime": "20:20",
-          "arrivalTime": "21:45",
+          "departureTime": "20:35",
+          "arrivalTime": "22:00",
           "flightNumber": null
         }
       ],
@@ -9364,8 +9331,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9398,13 +9365,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
-          "departureTime": "20:20",
-          "arrivalTime": "21:45",
+          "departureTime": "20:35",
+          "arrivalTime": "22:00",
           "flightNumber": null
         }
       ],
@@ -9493,8 +9460,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9527,13 +9494,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
-          "departureTime": "20:20",
-          "arrivalTime": "21:45",
+          "departureTime": "20:35",
+          "arrivalTime": "22:00",
           "flightNumber": null
         }
       ],
@@ -9622,8 +9589,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9656,13 +9623,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
-          "departureTime": "20:20",
-          "arrivalTime": "21:45",
+          "departureTime": "20:35",
+          "arrivalTime": "22:00",
           "flightNumber": null
         }
       ],
@@ -9751,8 +9718,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "22:30",
-          "arrivalTime": "23:55",
+          "departureTime": "21:40",
+          "arrivalTime": "23:05",
           "flightNumber": null
         }
       ],
@@ -9785,13 +9752,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "13:50",
-          "arrivalTime": "15:15",
+          "departureTime": "14:05",
+          "arrivalTime": "15:30",
           "flightNumber": null
         },
         {
-          "departureTime": "20:20",
-          "arrivalTime": "21:45",
+          "departureTime": "20:35",
+          "arrivalTime": "22:00",
           "flightNumber": null
         }
       ],
@@ -9836,13 +9803,6 @@
       ]
     },
     "STN-ORK": {
-      "2026-12-17": [
-        {
-          "departureTime": "20:35",
-          "arrivalTime": "22:00",
-          "flightNumber": null
-        }
-      ],
       "2026-12-18": [
         {
           "departureTime": "06:00",
@@ -11272,8 +11232,8 @@
       ],
       "2027-03-30": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -11316,8 +11276,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -11350,8 +11310,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
@@ -11401,8 +11361,8 @@
       ],
       "2027-04-06": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -11445,8 +11405,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -11479,8 +11439,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
@@ -11530,8 +11490,8 @@
       ],
       "2027-04-13": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -11574,8 +11534,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -11608,8 +11568,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
@@ -11659,8 +11619,8 @@
       ],
       "2027-04-20": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -11703,8 +11663,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -11737,8 +11697,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
@@ -11788,8 +11748,8 @@
       ],
       "2027-04-27": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -11832,8 +11792,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -11866,13 +11826,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
-          "departureTime": "18:30",
-          "arrivalTime": "19:55",
+          "departureTime": "18:45",
+          "arrivalTime": "20:10",
           "flightNumber": null
         }
       ],
@@ -11917,8 +11877,8 @@
       ],
       "2027-05-04": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -11961,8 +11921,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -11995,13 +11955,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
-          "departureTime": "18:30",
-          "arrivalTime": "19:55",
+          "departureTime": "18:45",
+          "arrivalTime": "20:10",
           "flightNumber": null
         }
       ],
@@ -12046,8 +12006,8 @@
       ],
       "2027-05-11": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -12090,8 +12050,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -12124,13 +12084,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
-          "departureTime": "18:30",
-          "arrivalTime": "19:55",
+          "departureTime": "18:45",
+          "arrivalTime": "20:10",
           "flightNumber": null
         }
       ],
@@ -12175,8 +12135,8 @@
       ],
       "2027-05-18": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -12219,8 +12179,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -12253,13 +12213,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
-          "departureTime": "18:30",
-          "arrivalTime": "19:55",
+          "departureTime": "18:45",
+          "arrivalTime": "20:10",
           "flightNumber": null
         }
       ],
@@ -12304,8 +12264,8 @@
       ],
       "2027-05-25": [
         {
-          "departureTime": "08:05",
-          "arrivalTime": "09:30",
+          "departureTime": "08:15",
+          "arrivalTime": "09:40",
           "flightNumber": null
         },
         {
@@ -12348,8 +12308,8 @@
           "flightNumber": null
         },
         {
-          "departureTime": "20:40",
-          "arrivalTime": "22:05",
+          "departureTime": "19:50",
+          "arrivalTime": "21:15",
           "flightNumber": null
         }
       ],
@@ -12382,13 +12342,13 @@
           "flightNumber": null
         },
         {
-          "departureTime": "12:00",
-          "arrivalTime": "13:25",
+          "departureTime": "12:15",
+          "arrivalTime": "13:40",
           "flightNumber": null
         },
         {
-          "departureTime": "18:30",
-          "arrivalTime": "19:55",
+          "departureTime": "18:45",
+          "arrivalTime": "20:10",
           "flightNumber": null
         }
       ],
@@ -12528,7 +12488,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 2038,
+    "flightsLoaded": 2032,
     "failures": []
   }
 }
