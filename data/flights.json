@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-22T22:05:15.978Z",
+  "generatedAt": "2026-12-23T10:18:08.395Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
       "2026-12-23": [
-        {
-          "departureTime": "06:10",
-          "arrivalTime": "07:25",
-          "flightNumber": null
-        },
         {
           "departureTime": "13:55",
           "arrivalTime": "15:10",
@@ -478,11 +473,6 @@
         }
       ],
       "2027-02-03": [
-        {
-          "departureTime": "06:10",
-          "arrivalTime": "07:25",
-          "flightNumber": null
-        },
         {
           "departureTime": "20:45",
           "arrivalTime": "22:00",
@@ -1922,11 +1912,6 @@
     "MAN-ORK": {
       "2026-12-23": [
         {
-          "departureTime": "07:50",
-          "arrivalTime": "09:05",
-          "flightNumber": null
-        },
-        {
           "departureTime": "12:15",
           "arrivalTime": "13:30",
           "flightNumber": null
@@ -2393,11 +2378,6 @@
         }
       ],
       "2027-02-03": [
-        {
-          "departureTime": "07:50",
-          "arrivalTime": "09:05",
-          "flightNumber": null
-        },
         {
           "departureTime": "19:05",
           "arrivalTime": "20:20",
@@ -6933,11 +6913,6 @@
     "ORK-STN": {
       "2026-12-23": [
         {
-          "departureTime": "07:35",
-          "arrivalTime": "09:00",
-          "flightNumber": null
-        },
-        {
           "departureTime": "15:55",
           "arrivalTime": "17:20",
           "flightNumber": null
@@ -9427,11 +9402,6 @@
     },
     "STN-ORK": {
       "2026-12-23": [
-        {
-          "departureTime": "09:25",
-          "arrivalTime": "10:50",
-          "flightNumber": null
-        },
         {
           "departureTime": "14:05",
           "arrivalTime": "15:30",
@@ -12016,7 +11986,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 1952,
+    "flightsLoaded": 1946,
     "failures": []
   }
 }
