@@ -1,22 +1,10 @@
 {
-  "generatedAt": "2026-12-29T04:40:46.133Z",
+  "generatedAt": "2026-12-29T21:16:08.061Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
-      "2026-12-29": [
-        {
-          "departureTime": "08:35",
-          "arrivalTime": "09:50",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "20:00",
-          "arrivalTime": "21:15",
-          "flightNumber": null
-        }
-      ],
       "2026-12-30": [
         {
           "departureTime": "06:10",
@@ -1850,18 +1838,6 @@
       ]
     },
     "MAN-ORK": {
-      "2026-12-29": [
-        {
-          "departureTime": "06:55",
-          "arrivalTime": "08:10",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "18:20",
-          "arrivalTime": "19:35",
-          "flightNumber": null
-        }
-      ],
       "2026-12-30": [
         {
           "departureTime": "07:50",
@@ -6655,23 +6631,6 @@
       ]
     },
     "ORK-STN": {
-      "2026-12-29": [
-        {
-          "departureTime": "08:00",
-          "arrivalTime": "09:25",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "13:00",
-          "arrivalTime": "14:25",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "19:25",
-          "arrivalTime": "20:50",
-          "flightNumber": null
-        }
-      ],
       "2026-12-30": [
         {
           "departureTime": "07:35",
@@ -9056,16 +9015,6 @@
     },
     "STN-ORK": {
       "2026-12-29": [
-        {
-          "departureTime": "09:50",
-          "arrivalTime": "11:15",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "14:50",
-          "arrivalTime": "16:15",
-          "flightNumber": null
-        },
         {
           "departureTime": "21:15",
           "arrivalTime": "22:40",
@@ -11550,7 +11499,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 1874,
+    "flightsLoaded": 1865,
     "failures": []
   }
 }
