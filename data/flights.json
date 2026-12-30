@@ -1,22 +1,10 @@
 {
-  "generatedAt": "2026-12-30T09:26:59.524Z",
+  "generatedAt": "2026-12-30T23:42:21.638Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
-      "2026-12-30": [
-        {
-          "departureTime": "13:55",
-          "arrivalTime": "15:10",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "20:45",
-          "arrivalTime": "22:00",
-          "flightNumber": null
-        }
-      ],
       "2026-12-31": [
         {
           "departureTime": "08:50",
@@ -1833,18 +1821,6 @@
       ]
     },
     "MAN-ORK": {
-      "2026-12-30": [
-        {
-          "departureTime": "12:15",
-          "arrivalTime": "13:30",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "19:05",
-          "arrivalTime": "20:20",
-          "flightNumber": null
-        }
-      ],
       "2026-12-31": [
         {
           "departureTime": "07:10",
@@ -5023,13 +4999,6 @@
       ]
     },
     "ORK-BHX": {
-      "2026-12-30": [
-        {
-          "departureTime": "21:45",
-          "arrivalTime": "23:00",
-          "flightNumber": null
-        }
-      ],
       "2026-12-31": [
         {
           "departureTime": "11:30",
@@ -5822,13 +5791,6 @@
       ]
     },
     "BHX-ORK": {
-      "2026-12-30": [
-        {
-          "departureTime": "20:05",
-          "arrivalTime": "21:20",
-          "flightNumber": null
-        }
-      ],
       "2026-12-31": [
         {
           "departureTime": "13:10",
@@ -6621,18 +6583,6 @@
       ]
     },
     "ORK-STN": {
-      "2026-12-30": [
-        {
-          "departureTime": "15:55",
-          "arrivalTime": "17:20",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "21:40",
-          "arrivalTime": "23:05",
-          "flightNumber": null
-        }
-      ],
       "2026-12-31": [
         {
           "departureTime": "07:50",
@@ -8999,23 +8949,6 @@
       ]
     },
     "STN-ORK": {
-      "2026-12-30": [
-        {
-          "departureTime": "09:25",
-          "arrivalTime": "10:50",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "14:05",
-          "arrivalTime": "15:30",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "19:50",
-          "arrivalTime": "21:15",
-          "flightNumber": null
-        }
-      ],
       "2026-12-31": [
         {
           "departureTime": "06:00",
@@ -11477,7 +11410,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 1861,
+    "flightsLoaded": 1850,
     "failures": []
   }
 }
