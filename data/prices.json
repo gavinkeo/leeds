@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-30T09:26:38.509Z",
+  "generatedAt": "2026-12-30T17:43:26.709Z",
   "providers": [
     "champions",
     "p1"
   ],
   "fx": {
     "base": "EUR",
-    "USD": 1.0662,
-    "GBP": 0.83415
+    "USD": 1.0597,
+    "GBP": 0.83448
   },
   "fixtures": {
     "new-h": {
       "home": "Leeds United",
       "away": "Newcastle United",
       "date": "2026-09-14",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": "https://champions-travel.com/football/leeds-united",
@@ -32,10 +32,10 @@
       "home": "Leeds United",
       "away": "Crystal Palace",
       "date": "2026-09-20",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 300,
-        "sourcePrice": 320,
+        "price": 272,
+        "sourcePrice": 288,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
         "status": "ok"
@@ -50,7 +50,7 @@
       "home": "Arsenal",
       "away": "Leeds United",
       "date": "2026-10-10",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 885,
         "sourcePrice": 991,
@@ -72,7 +72,7 @@
       "home": "Leeds United",
       "away": "Manchester United",
       "date": "2026-10-18",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 562,
         "sourcePrice": 628,
@@ -92,7 +92,7 @@
       "home": "Sunderland",
       "away": "Leeds United",
       "date": "2026-10-25",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -108,7 +108,7 @@
       "home": "Bournemouth",
       "away": "Leeds United",
       "date": "2026-10-31",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -124,7 +124,7 @@
       "home": "Leeds United",
       "away": "Tottenham Hotspur",
       "date": "2026-11-07",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 329,
         "sourcePrice": 366,
@@ -144,7 +144,7 @@
       "home": "Chelsea",
       "away": "Leeds United",
       "date": "2026-11-21",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 474,
         "sourcePrice": 521,
@@ -164,7 +164,7 @@
       "home": "Leeds United",
       "away": "Coventry City",
       "date": "2026-11-28",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 448,
         "sourcePrice": 491,
@@ -184,7 +184,7 @@
       "home": "Manchester City",
       "away": "Leeds United",
       "date": "2026-12-02",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 90,
         "sourcePrice": 98,
@@ -206,7 +206,7 @@
       "home": "Leeds United",
       "away": "Ipswich Town",
       "date": "2026-12-05",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 180,
         "sourcePrice": 195,
@@ -226,7 +226,7 @@
       "home": "Liverpool FC",
       "away": "Leeds United",
       "date": "2026-12-12",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": "https://champions-travel.com/football/liverpool-fc",
@@ -243,7 +243,7 @@
       "home": "Leeds United",
       "away": "Fulham",
       "date": "2026-12-19",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 390,
         "sourcePrice": 419,
@@ -263,7 +263,7 @@
       "home": "Aston Villa",
       "away": "Leeds United",
       "date": "2026-12-26",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 114,
         "sourcePrice": 124,
@@ -283,7 +283,7 @@
       "home": "Hull City",
       "away": "Leeds United",
       "date": "2026-12-29",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -299,7 +299,7 @@
       "home": "Leeds United",
       "away": "Everton",
       "date": "2027-01-01",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 269,
         "sourcePrice": 288,
@@ -319,10 +319,10 @@
       "home": "Leeds United",
       "away": "Manchester City",
       "date": "2027-01-06",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 210,
-        "sourcePrice": 224,
+        "price": 181,
+        "sourcePrice": 192,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
         "status": "ok"
@@ -337,10 +337,10 @@
       "home": "Tottenham Hotspur",
       "away": "Leeds United",
       "date": "2027-01-16",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 150,
-        "sourcePrice": 160,
+        "price": 139,
+        "sourcePrice": 147,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/tottenham-hotspur",
         "status": "ok"
@@ -355,9 +355,9 @@
       "home": "Leeds United",
       "away": "Chelsea",
       "date": "2027-01-23",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 420,
+        "price": 423,
         "sourcePrice": 448,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -373,7 +373,7 @@
       "home": "Coventry City",
       "away": "Leeds United",
       "date": "2027-01-30",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -389,9 +389,9 @@
       "home": "Leeds United",
       "away": "Bournemouth",
       "date": "2027-02-06",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 420,
+        "price": 423,
         "sourcePrice": 448,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -407,7 +407,7 @@
       "home": "Everton",
       "away": "Leeds United",
       "date": "2027-02-10",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -423,10 +423,10 @@
       "home": "Leeds United",
       "away": "Aston Villa",
       "date": "2027-02-20",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 480,
-        "sourcePrice": 512,
+        "price": 513,
+        "sourcePrice": 544,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
         "status": "ok"
@@ -441,9 +441,9 @@
       "home": "Fulham",
       "away": "Leeds United",
       "date": "2027-02-27",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 120,
+        "price": 121,
         "sourcePrice": 128,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/fulham",
@@ -461,9 +461,9 @@
       "home": "Leeds United",
       "away": "Hull City",
       "date": "2027-03-03",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 420,
+        "price": 423,
         "sourcePrice": 448,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -479,9 +479,9 @@
       "home": "Leeds United",
       "away": "Brighton & Hove Albion",
       "date": "2027-03-13",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 510,
+        "price": 513,
         "sourcePrice": 544,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -497,7 +497,7 @@
       "home": "Newcastle United",
       "away": "Leeds United",
       "date": "2027-03-20",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -513,9 +513,9 @@
       "home": "Leeds United",
       "away": "Nottingham Forest",
       "date": "2027-04-10",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 540,
+        "price": 544,
         "sourcePrice": 576,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -531,9 +531,9 @@
       "home": "Brentford",
       "away": "Leeds United",
       "date": "2027-04-17",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 390,
+        "price": 393,
         "sourcePrice": 416,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/brentford",
@@ -549,7 +549,7 @@
       "home": "Leeds United",
       "away": "Liverpool FC",
       "date": "2027-04-24",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": 440,
         "sourcePrice": 505,
@@ -569,7 +569,7 @@
       "home": "Ipswich Town",
       "away": "Leeds United",
       "date": "2027-05-01",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
         "price": null,
         "url": null,
@@ -585,9 +585,9 @@
       "home": "Leeds United",
       "away": "Arsenal",
       "date": "2027-05-08",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 510,
+        "price": 513,
         "sourcePrice": 544,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -603,9 +603,9 @@
       "home": "Manchester United",
       "away": "Leeds United",
       "date": "2027-05-15",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 174,
+        "price": 176,
         "sourcePrice": 186,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/manchester-united",
@@ -621,9 +621,9 @@
       "home": "Leeds United",
       "away": "Sunderland",
       "date": "2027-05-23",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 450,
+        "price": 453,
         "sourcePrice": 480,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/leeds-united",
@@ -639,9 +639,9 @@
       "home": "Crystal Palace",
       "away": "Leeds United",
       "date": "2027-05-30",
-      "checkedAt": "2026-12-30T09:26:38.509Z",
+      "checkedAt": "2026-12-30T17:43:26.709Z",
       "champions": {
-        "price": 162,
+        "price": 163,
         "sourcePrice": 173,
         "sourceCurrency": "USD",
         "url": "https://champions-travel.com/football/crystal-palace",
