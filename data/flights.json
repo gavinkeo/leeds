@@ -1,28 +1,11 @@
 {
-  "generatedAt": "2026-12-31T15:22:48.740Z",
+  "generatedAt": "2027-01-01T11:17:21.056Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
-      "2026-12-31": [
-        {
-          "departureTime": "15:20",
-          "arrivalTime": "16:35",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "20:40",
-          "arrivalTime": "21:55",
-          "flightNumber": null
-        }
-      ],
       "2027-01-01": [
-        {
-          "departureTime": "06:15",
-          "arrivalTime": "07:30",
-          "flightNumber": null
-        },
         {
           "departureTime": "19:50",
           "arrivalTime": "21:05",
@@ -1816,19 +1799,7 @@
       ]
     },
     "MAN-ORK": {
-      "2026-12-31": [
-        {
-          "departureTime": "19:00",
-          "arrivalTime": "20:15",
-          "flightNumber": null
-        }
-      ],
       "2027-01-01": [
-        {
-          "departureTime": "07:55",
-          "arrivalTime": "09:10",
-          "flightNumber": null
-        },
         {
           "departureTime": "21:30",
           "arrivalTime": "22:45",
@@ -3622,13 +3593,6 @@
       ]
     },
     "ORK-LPL": {
-      "2026-12-31": [
-        {
-          "departureTime": "16:55",
-          "arrivalTime": "18:05",
-          "flightNumber": null
-        }
-      ],
       "2027-01-01": [
         {
           "departureTime": "16:20",
@@ -4303,13 +4267,6 @@
       ]
     },
     "LPL-ORK": {
-      "2026-12-31": [
-        {
-          "departureTime": "15:20",
-          "arrivalTime": "16:30",
-          "flightNumber": null
-        }
-      ],
       "2027-01-01": [
         {
           "departureTime": "14:45",
@@ -4984,13 +4941,6 @@
       ]
     },
     "ORK-BHX": {
-      "2027-01-01": [
-        {
-          "departureTime": "06:05",
-          "arrivalTime": "07:20",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "19:50",
@@ -5769,13 +5719,6 @@
       ]
     },
     "BHX-ORK": {
-      "2027-01-01": [
-        {
-          "departureTime": "07:45",
-          "arrivalTime": "09:00",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "21:30",
@@ -6554,24 +6497,7 @@
       ]
     },
     "ORK-STN": {
-      "2026-12-31": [
-        {
-          "departureTime": "16:10",
-          "arrivalTime": "17:35",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "18:45",
-          "arrivalTime": "20:10",
-          "flightNumber": null
-        }
-      ],
       "2027-01-01": [
-        {
-          "departureTime": "07:50",
-          "arrivalTime": "09:15",
-          "flightNumber": null
-        },
         {
           "departureTime": "14:40",
           "arrivalTime": "16:05",
@@ -8910,19 +8836,7 @@
       ]
     },
     "STN-ORK": {
-      "2026-12-31": [
-        {
-          "departureTime": "20:35",
-          "arrivalTime": "22:00",
-          "flightNumber": null
-        }
-      ],
       "2027-01-01": [
-        {
-          "departureTime": "06:00",
-          "arrivalTime": "07:25",
-          "flightNumber": null
-        },
         {
           "departureTime": "12:50",
           "arrivalTime": "14:15",
@@ -11356,7 +11270,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 1840,
+    "flightsLoaded": 1826,
     "failures": []
   }
 }
