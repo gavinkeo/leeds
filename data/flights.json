@@ -1,17 +1,10 @@
 {
-  "generatedAt": "2027-01-01T11:17:21.056Z",
+  "generatedAt": "2027-01-02T00:47:14.385Z",
   "source": "Ryanair timetable API",
   "localTimes": true,
   "refreshWindowHours": 12,
   "routes": {
     "ORK-MAN": {
-      "2027-01-01": [
-        {
-          "departureTime": "19:50",
-          "arrivalTime": "21:05",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "12:15",
@@ -1799,13 +1792,6 @@
       ]
     },
     "MAN-ORK": {
-      "2027-01-01": [
-        {
-          "departureTime": "21:30",
-          "arrivalTime": "22:45",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "13:55",
@@ -3593,13 +3579,6 @@
       ]
     },
     "ORK-LPL": {
-      "2027-01-01": [
-        {
-          "departureTime": "16:20",
-          "arrivalTime": "17:30",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "13:50",
@@ -4267,13 +4246,6 @@
       ]
     },
     "LPL-ORK": {
-      "2027-01-01": [
-        {
-          "departureTime": "14:45",
-          "arrivalTime": "15:55",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "12:15",
@@ -6497,18 +6469,6 @@
       ]
     },
     "ORK-STN": {
-      "2027-01-01": [
-        {
-          "departureTime": "14:40",
-          "arrivalTime": "16:05",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "23:05",
-          "arrivalTime": "00:30",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "06:40",
@@ -8836,18 +8796,6 @@
       ]
     },
     "STN-ORK": {
-      "2027-01-01": [
-        {
-          "departureTime": "12:50",
-          "arrivalTime": "14:15",
-          "flightNumber": null
-        },
-        {
-          "departureTime": "21:15",
-          "arrivalTime": "22:40",
-          "flightNumber": null
-        }
-      ],
       "2027-01-02": [
         {
           "departureTime": "08:30",
@@ -11270,7 +11218,7 @@
     "successful": 72,
     "failed": 0,
     "preservedMonths": 0,
-    "flightsLoaded": 1826,
+    "flightsLoaded": 1818,
     "failures": []
   }
 }
